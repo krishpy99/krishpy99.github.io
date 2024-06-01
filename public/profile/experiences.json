@@ -1,0 +1,48 @@
+{
+    "experiences": [
+        {
+            "title": "Software Engineer",
+            "subtitle": "Barclays PLC",
+            "workType": "Full-time",
+            "workDescription": [
+                "Implemented a log retrieval feature using the MERN stack, enhancing retrieval efficiency by 35% and improving system performance and scalability.",
+                "Developed and maintained RESTful APIs for internal applications, ensuring 25% faster data exchange and improving user experience.",
+                "Spearheaded the migration of legacy systems to modern frameworks, improving system reliability by 40% and reducing maintenance costs by 30%.",
+                "Created and optimized a microservices architecture for internal applications, improving scalability and reducing deployment times by 18%."
+            ],
+            "dateText": "Nov 2022 - Aug 2023"
+        },
+        {
+            "title": "Graduate Analyst",
+            "subtitle": "Barclays PLC",
+            "workType": "Full-time",
+            "workDescription": [
+                "Implemented continuous integration and continuous deployment (CI/CD) pipelines, significantly improving development efficiency and reducing deployment errors by 40%.",
+                "Innovated marking algorithms for daily transactions, processing data for 100M Barclays UK customers, reducing transaction processing time by 25%.",
+                "Developed a testing suite for new features, reducing bugs in production by 70% increasing code quality.",
+                "Designed and deployed an inventory management application using React, Spring, MongoDB, and Docker, securing 1st place in an internal hackathon."
+            ],
+            "dateText": "Sep 2021 – Oct 2022"
+        }, 
+        {
+            "title": "Software Engineer",
+            "subtitle": "Tesark Technologies",
+            "workType": "Internship - Full time",
+            "workDescription": [
+                "Developed a fully functional library system as part of learning curve for Ruby on Rails as a framework.",
+                "Worked on a feature for scheduling tasks for employees in an internal application."
+            ],
+            "dateText": "Dec 2019 – Jan 2020"
+        },
+        {
+            "title": "Frontend Intern",
+            "subtitle": "National Centre for Coastal Research",
+            "workType": "Internship - Full time",
+            "workDescription": [
+                "Devised a dashboard for fishery applications writing more than 500 lines of code.",
+                "Participated in field testing of coastline monitoring application by marking more than 50 points, 10 miles into the ocean."
+            ],
+            "dateText": "Apr 2019 – May 2019"
+        }
+    ]
+}

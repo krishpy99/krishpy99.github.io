@@ -1,0 +1,16 @@
+{
+    "social": [
+        {
+            "network" : "linkedin",
+            "href": "https://linkedin.com/in/yk2310"
+        },
+        {
+            "network" : "github",
+            "href": "https://github.com/krishpy99"
+        },
+        {
+            "network" : "email",
+            "href": "mailto:krish99.public@gmail.com"
+        }
+    ]
+}

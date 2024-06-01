@@ -1,0 +1,22 @@
+{
+    "education":[
+        {
+            "title": "Aug 2023 - Present",
+            "cardTitle": "MS, Computer Science",
+            "cardSubtitle":"Northeastern University",
+            "cardDetailedText": "CGPA - 3.91"
+        },
+        {
+            "title": "Aug 2017 - Jun 2021",
+            "cardTitle": "B.Engg, Computer Science and Engineering",
+            "cardSubtitle":"Anna University, Chennai",
+            "cardDetailedText": "CGPA - 8.42"
+        },
+        {
+            "title": "Jun 2015 - May 2017",
+            "cardTitle": "High School",
+            "cardSubtitle":"DAV Public School, Chennai",
+            "cardDetailedText": "Percentage - 93.6%"
+        }
+    ]
+}
