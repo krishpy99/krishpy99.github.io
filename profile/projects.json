@@ -1,0 +1,116 @@
+{
+    "projects" : [
+        {
+            "image" : "images/projects/inksight.jpg",
+            "title": "Inksight",
+            "bodyText": "Empowering seamless transition from handwritten to digital realms through cutting-edge text detection technology.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/krishpy99/inksight"
+                }
+            ],
+            "tags" : [
+                "Python",
+                "Tensorflow",
+                "OpenCV",
+                "Neural Networks"
+            ]
+        },
+        {
+            "image" : "images/projects/ers.jpg",
+            "title": "Employability Rating System",
+            "bodyText": "Revolutionizing workforce dynamics with an innovative employability rating system, bridging skillsets to opportunities seamlessly.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/krishpy99/Employability-Rating-System-using-Flask"
+                }
+            ],
+            "tags" : [
+                "Python",
+                "Linear Regression",
+                "Flask"
+            ]
+        },
+        {
+            "image" : "images/projects/social-app.jpg",
+            "title": "Social Network Simulation",
+            "bodyText": "An innovative app that provides a platform for meaningful interactions and enriching connections, right at your fingertips.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/krishpy99/Social-app"
+                }
+            ],
+            "tags" : [
+                "ReactJS",
+                "ExpressJS",
+                "Firebase"
+            ]
+        },
+        {
+            "image" : "images/projects/collision.jpg",
+            "title": "Vehicle Collision Detection",
+            "bodyText": "Designed to enhance road safety, this app detects potential collisions in real-time, providing users with alerts to avoid accidents and ensure safer travels.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/krishpy99/Video-Surveillance"
+                }
+            ],
+            "tags" : [
+                "Python",
+                "OpenCV",
+                "Tensorflow"
+            ]
+        },
+        {
+            "image" : "images/projects/discord-bot.jpg",
+            "title": "Simple Discord Bot",
+            "bodyText": "A versatile tool designed to streamline your server experience with basic commands for moderation, information retrieval, and entertainment.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/krishpy99/The-Basic-Bot"
+                }
+            ],
+            "tags" : [
+                "Python"
+            ]
+        },
+        {
+            "image" : "images/projects/course-scheduler.jpg",
+            "title": "Course Scheduler",
+            "bodyText": "Seamlessly organize your schedule based on course prerequisites, ensuring a smooth progression through your academic journey.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/krishpy99/course-scheduler"
+                },
+                {
+                    "text": "Live",
+                    "href": "https://krishpy99.github.io/course-scheduler/"
+                }
+            ],
+            "tags" : [
+                "Vue.js"
+            ]
+        },
+        {
+            "image" : "images/projects/ai-blogger.jpg",
+            "title": "Lazyblog - The AI Blogger",
+            "bodyText": "Powered by advanced AI algorithms, this innovative platform generates insightful articles on diverse topics",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/krishpy99/lazyblog"
+                }
+            ],
+            "tags" : [
+                "Python",
+                "FastAPI"
+            ]
+        }
+    ]
+}
