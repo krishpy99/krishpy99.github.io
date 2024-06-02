@@ -13,14 +13,17 @@ const styles = {
     flexDirection: 'column',
     whiteSpace: 'pre-wrap',
     textAlign: 'left',
-    fontSize: '1.2em',
-    fontWeight: 500,
+    fontSize: '1rem', // Reduced font size for better readability on smaller screens
   },
   introImageContainer: {
     margin: 10,
     justifyContent: 'center',
     alignItems: 'center',
     display: 'flex',
+  },
+  profileImage: {
+    maxWidth: '100%', // Ensure the image doesn't exceed the container width
+    height: 'auto', // Maintain aspect ratio
   },
 };
 
@@ -29,9 +32,7 @@ function About(props) {
   const [data, setData] = useState(null);
 
   const parseIntro = (text) => (
-    <ReactMarkdown
-      children={text}
-    />
+    <ReactMarkdown children={text} />
   );
 
   useEffect(() => {
@@ -48,20 +49,20 @@ function About(props) {
       <Header title={header} />
       <div className="section-content-container">
         <Container>
-          {data
-            ? (
-              <Fade>
-                <Row>
-                  <Col style={styles.introTextContainer}>
-                    {parseIntro(data.about)}
-                  </Col>
-                  <Col style={styles.introImageContainer}>
-                    <img src={data?.imageSource} alt="profile" />
-                  </Col>
-                </Row>
-              </Fade>
-            )
-            : <FallbackSpinner />}
+          {data ? (
+            <Fade>
+              <Row>
+                <Col xs={12} md={6} style={styles.introTextContainer}>
+                  {parseIntro(data.about)}
+                </Col>
+                <Col xs={12} md={6} style={styles.introImageContainer}>
+                  <img src={data?.imageSource} alt="profile" style={styles.profileImage} />
+                </Col>
+              </Row>
+            </Fade>
+          ) : (
+            <FallbackSpinner />
+          )}
         </Container>
       </div>
     </>
