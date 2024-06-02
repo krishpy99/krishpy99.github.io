@@ -9,14 +9,12 @@ import FallbackSpinner from './FallbackSpinner';
 
 const styles = {
   introTextContainer: {
-    margin: 10,
     flexDirection: 'column',
     whiteSpace: 'pre-wrap',
-    textAlign: 'left',
+    textAlign: 'justify',
     fontSize: '1rem', // Reduced font size for better readability on smaller screens
   },
   introImageContainer: {
-    margin: 10,
     justifyContent: 'center',
     alignItems: 'center',
     display: 'flex',
@@ -24,6 +22,9 @@ const styles = {
   profileImage: {
     maxWidth: '100%', // Ensure the image doesn't exceed the container width
     height: 'auto', // Maintain aspect ratio
+  },
+  rowContainer: {
+    margin: 10,
   },
 };
 
@@ -51,7 +52,7 @@ function About(props) {
         <Container>
           {data ? (
             <Fade>
-              <Row>
+              <Row style={styles.rowContainer}>
                 <Col xs={12} md={6} style={styles.introTextContainer}>
                   {parseIntro(data.about)}
                 </Col>
