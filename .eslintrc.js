@@ -18,6 +18,9 @@ module.exports = {
     'react',
   ],
   rules: {
+    'object-curly-newline': ['error', {
+      ImportDeclaration: 'never',
+    }],
     'prefer-template': 0,
     'react/no-children-prop': [0],
     'linebreak-style': 0
