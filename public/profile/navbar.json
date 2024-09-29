@@ -37,7 +37,12 @@
             "title": "Resume",
             "href": "https://drive.google.com/file/d/1pesdAc19mOPf1xJ9VfVWyJKE8QFn6Lbj/view?usp=sharing",
             "type": "link"
-        }
+        },
+		{
+			"title": "Blog",
+			"href": "https://medium.com/@krishpy99",
+			"type": "link"
+		}
     ]
 
 }
