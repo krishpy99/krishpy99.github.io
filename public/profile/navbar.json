@@ -1,48 +1,48 @@
 {
-    "logo" : {
-        "source": "images/logo.png",
-        "height" : 45,
-        "width" : 50
-    },
-    "sections": [
-        {
-            "title": "Home",
-            "href": "/"
-        },
-        {
-            "title": "About",
-            "href": "/about"
-        },
-        {
-            "title": "Skills",
-            "href": "/skills"
-        },
-        {
-            "title": "Education",
-            "href": "/education"
-        },
-        {
-            "title": "Certificates",
-            "href": "/certificates"
-        },
-        {
-            "title": "Experience",
-            "href": "/experience"
-        },
-        {
-            "title": "Projects",
-            "href": "/projects"
-        },
-        {
-            "title": "Resume",
-            "href": "https://drive.google.com/file/d/1RBOcrkJqhtgqILDgUCi2WI-8dM3hFU6r/view?usp=sharing",
-            "type": "link"
-        },
-	{
-		"title": "Blog",
-		"href": "https://medium.com/@krishpy99",
-		"type": "link"
-	}
-    ]
+	"logo" : {
+		"source": "images/logo.png",
+		"height" : 45,
+		"width" : 50
+	},
+	"sections": [
+		{
+			"title": "Home",
+			"href": "/"
+		},
+		{
+			"title": "About",
+			"href": "/about"
+		},
+		{
+			"title": "Skills",
+			"href": "/skills"
+		},
+		{
+			"title": "Education",
+			"href": "/education"
+		},
+		{
+			"title": "Certificates",
+			"href": "/certificates"
+		},
+		{
+			"title": "Experience",
+			"href": "/experience"
+		},
+		{
+			"title": "Projects",
+			"href": "/projects"
+		},
+		{
+			"title": "Resume",
+			"href": "https://drive.google.com/file/d/1RBOcrkJqhtgqILDgUCi2WI-8dM3hFU6r/view?usp=sharing",
+			"type": "link"
+		},
+		{
+			"title": "Blog",
+			"href": "https://medium.com/@krishpy99",
+			"type": "link"
+		}
+	]
 
 }
