@@ -1,8 +1,8 @@
 import React, { useState, useEffect, Suspense } from 'react';
 import { Switch, Route } from 'react-router-dom';
-import FallbackSpinner from './components/FallbackSpinner';
-import NavBarWithRouter from './components/NavBar';
-import Home from './components/Home';
+import FallbackSpinner from './components/ui/FallbackSpinner';
+import NavBarWithRouter from './components/layout/NavBar';
+import Home from './pages/Home';
 import endpoints from './constants/endpoints';
 
 function MainApp() {
@@ -13,7 +13,14 @@ function MainApp() {
       method: 'GET',
     })
       .then((res) => res.json())
-      .then((res) => setData(res))
+      .then((res) => {
+        // Filter out the About route since it's now part of Home
+        const filteredData = {
+          ...res,
+          sections: res.sections.filter((route) => route.path !== '/about' && route.component !== 'About'),
+        };
+        setData(filteredData);
+      })
       .catch((err) => err);
   }, []);
 
@@ -26,7 +33,7 @@ function MainApp() {
             <Route exact path="/" component={Home} />
             {data
               && data.sections.map((route) => {
-                const SectionComponent = React.lazy(() => import('./components/' + route.component));
+                const SectionComponent = React.lazy(() => import('./pages/' + route.component));
                 return (
                   <Route
                     key={route.headerTitle}

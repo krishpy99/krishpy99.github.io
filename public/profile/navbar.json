@@ -1,7 +1,7 @@
 {
 	"logo" : {
-		"source": "images/logo.png",
-		"height" : 45,
+		"source": "images/logo.svg",
+		"height" : 60,
 		"width" : 50
 	},
 	"sections": [
@@ -35,12 +35,12 @@
 		},
 		{
 			"title": "Resume",
-			"href": "https://drive.google.com/file/d/1RBOcrkJqhtgqILDgUCi2WI-8dM3hFU6r/view?usp=sharing",
+			"href": "https://share-things.netlify.app/view/95eaad93",
 			"type": "link"
 		},
 		{
 			"title": "Blog",
-			"href": "https://medium.com/@krishpy99",
+			"href": "https://medium.com/@ecswe",
 			"type": "link"
 		}
 	]
