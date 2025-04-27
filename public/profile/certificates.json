@@ -1,0 +1,81 @@
+{
+    "certificates" : [
+        {
+            "image" : "images/certificates/ds.png",
+            "title": "Introduction to Data Science",
+            "university": "University of Michigan",
+            "links": [
+                {
+                    "text": "Coursera",
+                    "href": "https://coursera.org/share/5d21a38a679723b43c2d2a45f40f2c8f"
+                }
+            ]
+        },
+        {
+            "image" : "images/certificates/fpm.png",
+            "title": "Project Management",
+            "university": "Google",
+            "links": [
+                {
+                    "text": "Coursera",
+                    "href": "https://coursera.org/share/0b43bbef9ac2b49bfb0c61729271a64e"
+                }
+            ]
+        },
+        {
+            "image" : "images/certificates/gcp.png",
+            "title": "Cloud Fundamentals",
+            "university": "Google Cloud",
+            "links": [
+                {
+                    "text": "Coursera",
+                    "href": "https://coursera.org/share/ab4abc315535bd96d3c805441cf3c9de"
+                }
+            ]
+        },
+        {
+            "image" : "images/certificates/ml.png",
+            "title": "Machine Learning",
+            "university": "Stanford University",
+            "links": [
+                {
+                    "text": "Coursera",
+                    "href": "https://coursera.org/share/b76edb1c16934e4a06f3553c2c4e67b8"
+                }
+            ]
+        },
+        {
+            "image" : "images/certificates/negotiation.png",
+            "title": "Introduction to Negotiation",
+            "university": "Yale University",
+            "links": [
+                {
+                    "text": "Coursera",
+                    "href": "https://coursera.org/share/4afcee7b3153a206f61c7910e613588b"
+                }
+            ]
+        },
+        {
+            "image" : "images/certificates/plt.png",
+            "title": "Applied charting & Plotting",
+            "university": "University of Michigan",
+            "links": [
+                {
+                    "text": "Coursera",
+                    "href": "https://coursera.org/share/60e08a9390dc0ed469da34213f7a9d9c"
+                }
+            ]
+        },
+        {
+            "image" : "images/certificates/prob.png",
+            "title": "Introduction to Probability",
+            "university": "University of Zurich",
+            "links": [
+                {
+                    "text": "Coursera",
+                    "href": "https://coursera.org/share/8e7745ee058ea168782a1bb518b8fba1"
+                }
+            ]
+        }
+    ]
+}
