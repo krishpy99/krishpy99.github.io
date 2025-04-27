@@ -1,0 +1,87 @@
+{
+    "intro": "I love to learn new things and experiment with new technologies.\nThese are some of the major languages, technologies, tools and platforms I have worked with:",
+    "skills": [{
+     
+            "title": "Languages & Databases",
+            "items" : [
+     
+                {
+                    "icon": "Coffee",
+                    "title": "Java"
+                },
+                {
+                    "icon": "FileJs",
+                    "title": "JavaScript"
+                },
+                {
+                    "icon": "FileType",
+                    "title": "TypeScript"
+                },
+                {
+                    "icon": "FileCode",
+                    "title": "Python"
+                },
+                {
+                    "icon": "FilePlus",
+                    "title": "C++"
+                },
+                {
+                    "icon": "Database",
+                    "title": "SQL"
+                },
+                {
+                    "icon": "Boxes",
+                    "title": "NoSQL"
+                },
+                {
+                    "icon": "Golang",
+                    "title": "Go"
+                }
+        ]},
+        {
+            "title": "Frameworks & Technologies",
+            "items" : [
+                {
+                    "icon": "Smartphone",
+                    "title": "Android"
+                },
+                {
+                    "icon": "Atom",
+                    "title": "React"
+                },
+                {
+                    "icon": "Server",
+                    "title": "Nodejs"
+                },
+                {
+                    "icon": "Smartphone",
+                    "title": "react-native"
+                },
+                {
+                    "icon": "Globe",
+                    "title": "django"
+                }
+            ]
+        },
+        {
+            "title" : "Tools & Platforms",
+            "items": [
+                {
+                    "icon": "Code2",
+                    "title": "Android Studio"
+                },
+                {
+                    "icon": "Github",
+                    "title": "Git"
+                },
+                {
+                    "icon": "Container",
+                    "title": "Docker"
+                },
+                {
+                    "icon": "Flame",
+                    "title": "Firebase"
+                }
+            ]
+    }
+]}
