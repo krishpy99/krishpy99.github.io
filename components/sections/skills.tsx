@@ -1,6 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { useState, useEffect } from "react";
 import * as Icons from "lucide-react";
+import React, { SVGProps } from "react";
 
 interface SkillItem {
   icon: string;
@@ -18,8 +19,7 @@ interface SkillsData {
 }
 
 // Dynamic function to get icons from Lucide
-const DynamicIcon = ({ name, ...props }: { name: string, [key: string]: any }) => {
-  // Cast to any to avoid TypeScript errors with the component type
+const DynamicIcon = ({ name, ...props }: { name: string } & SVGProps<SVGSVGElement>) => {
   const IconComponent = (Icons[name as keyof typeof Icons] || Icons.Code) as React.ElementType;
   return <IconComponent {...props} />;
 };

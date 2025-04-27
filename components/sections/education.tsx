@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { GraduationCap, BookOpen } from "lucide-react";
+import { GraduationCap } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { TimelineLayout } from "@/components/ui/timeline/timeline-layout";
 import { TimelineItem } from "@/components/ui/timeline/timeline";

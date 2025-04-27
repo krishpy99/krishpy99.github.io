@@ -1,4 +1,4 @@
-import { Calendar, Briefcase, ArrowRight } from "lucide-react";
+import { Briefcase, ArrowRight } from "lucide-react";
 import { TimelineLayout } from "@/components/ui/timeline/timeline-layout";
 import { TimelineItem } from "@/components/ui/timeline/timeline";
 import { useState, useEffect } from "react";

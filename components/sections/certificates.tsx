@@ -57,6 +57,8 @@ const Certificates = () => {
       try {
         const response = await fetch('/profile/certificates.json');
         const data = await response.json();
+        // Reverse the certificates array before setting the state
+        data.certificates = [...data.certificates].reverse();
         setCertificatesData(data);
       } catch (error) {
         console.error('Error loading certificates data:', error);

@@ -38,6 +38,8 @@ const Projects = () => {
       try {
         const response = await fetch('/profile/projects.json');
         const data = await response.json();
+        // Reverse the projects array before setting the state
+        data.projects = [...data.projects].reverse();
         setProjectsData(data);
       } catch (error) {
         console.error('Error loading projects data:', error);

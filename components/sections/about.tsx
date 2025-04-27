@@ -62,7 +62,7 @@ const About = () => {
               ) : (
                 <>
                   <p className="mb-6 text-lg text-muted-foreground">
-                    Hello! I'm a passionate software engineer with a strong background in full-stack development.
+                    Hello! I&apos;m a passionate software engineer with a strong background in full-stack development.
                   </p>
                   <p className="mb-6 text-lg text-muted-foreground">
                     I specialize in building responsive web applications with modern technologies.

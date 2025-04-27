@@ -1,12 +1,7 @@
-import { useState, useEffect } from "react";
-import Link from "next/link";
+import { useState, useEffect, useMemo } from "react";
 import { Button } from "@/components/ui/button";
 import { AlignRight, X } from "lucide-react";
 import { ThemeToggle } from "@/components/ui/theme-toggle";
-
-interface HomeData {
-  name: string;
-}
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -14,7 +9,7 @@ const Header = () => {
   const [pastFirstSection, setPastFirstSection] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
 
-  const navigationLinks = [
+  const navigationLinks = useMemo(() => [
     { id: "about", label: "About" },
     { id: "education", label: "Education" },
     { id: "experience", label: "Experience" },
@@ -22,10 +17,9 @@ const Header = () => {
     { id: "projects", label: "Projects" },
     { id: "certificates", label: "Certificates" },
     { id: "contact", label: "Contact" }
-  ];
+  ], []);
 
   useEffect(() => {
-    
     const handleScroll = () => {
       // Basic scroll detection
       setScrolled(window.scrollY > 10);
@@ -59,7 +53,7 @@ const Header = () => {
     // Execute once on mount to set the initial active section
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
-  }, [activeSection]);
+  }, [activeSection, navigationLinks]);
 
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
 

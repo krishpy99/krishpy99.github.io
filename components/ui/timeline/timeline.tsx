@@ -11,9 +11,16 @@ interface TimelineItemProps {
 
 export function TimelineItem({ title, subtitle, dateText, icon, children, index }: TimelineItemProps) {
   const isEven = index % 2 === 0;
-  const liClass = `mb-10 w-1/2 relative ${isEven ? 'left-0 pr-8' : 'left-1/2 pl-8'}`;
-  const iconClass = `absolute top-0 transform -translate-y-1/2 flex items-center justify-center w-8 h-8 bg-primary text-white rounded-full ring-4 ring-white dark:ring-gray-900 z-10 ${isEven ? 'right-0 translate-x-1/2' : 'left-0 -translate-x-1/2'}`;
-
+  
+  const liClass = `mb-10 relative w-full pl-8 md:w-1/2 ${
+    isEven ? 'md:left-0 md:pl-0 md:pr-8' : 'md:left-1/2 md:pl-8'
+  }`;
+  
+  // Icon positioning - left side on mobile, alternating on desktop with improved dark mode visibility
+  const iconClass = `absolute top-0 transform -translate-y-1/2 flex items-center justify-center w-8 h-8 bg-primary text-white dark:bg-gray-800 dark:text-primary rounded-full ring-4 ring-white dark:ring-gray-700 z-10 left-0 -translate-x-1/2 ${
+    isEven ? 'md:right-0 md:left-auto md:translate-x-1/2 md:-translate-x-0' : 'md:left-0 md:-translate-x-1/2'
+  }`;
+  
   return (
     <li className={liClass}>
       <span className={iconClass}>{icon}</span>
